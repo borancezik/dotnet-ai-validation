@@ -1,0 +1,6 @@
+@DotNet.AI.Validation_HostAddress = http://localhost:5162
+
+GET {{DotNet.AI.Validation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
